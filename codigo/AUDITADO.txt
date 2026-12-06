@@ -1,0 +1,6 @@
+Código auditado el 2026-12-06 (sin telemetría, sin código oculto, sin acceso a archivos personales).
+WhisperLiveKit (Apache-2.0) — https://github.com/QuentinFuxa/WhisperLiveKit
+  commit 4ee98621ca62d0ad5ba35135ac8ab6a3d7afcc4d (versión 0.2.28)
+Submódulo third_party/qwen3-asr-causal — https://github.com/QuentinFuxa/Qwen3-ASR-causal
+  commit 89752586ca978d72773732422b81bf03eea2e5e2
+Se omitieron imágenes, documentación, pruebas, extensión de ejemplo y app de macOS (no se usan).

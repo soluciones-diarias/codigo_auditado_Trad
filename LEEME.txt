@@ -1,0 +1,24 @@
+MOTOR DE VOZ LOCAL PARA "TRADUCTOR FLOTANTE"  (WhisperLiveKit 0.2.28, código auditado)
+=====================================================================================
+
+Qué es: un programa que corre EN TU PC (dentro de Docker) y convierte el audio de los
+videos en texto con puntuación real y separación de personas (P1, P2...). La extensión
+de Chrome le manda el audio a http://127.0.0.1:8000 y muestra los subtítulos traducidos.
+Nada sale de tu PC (solo se descargan una vez las librerías y los modelos).
+
+INSTALAR
+  1. Doble clic en Instalar_Subtitulos_IA.py  (o: python Instalar_Subtitulos_IA.py)
+  2. Sigue lo que pide. Si te dice "reinicia", reinicia y vuelve a ejecutarlo: continúa
+     donde se quedó.
+  3. La primera vez tarda (descarga varios GB). Después arranca en segundos.
+
+USO DIARIO
+  - Iniciar_Subtitulos.bat   : enciende el motor (o simplemente abre Docker Desktop)
+  - Detener_Subtitulos.bat   : lo apaga y libera la tarjeta gráfica (útil para jugar)
+  - Estado_Subtitulos.bat    : muestra si está funcionando y sus últimos mensajes
+  - Desinstalar_Subtitulos.bat: borra todo lo instalado por este motor
+
+CONTENIDO DE ESTA CARPETA
+  codigo_auditado.zip  -> código revisado (el instalador verifica su huella SHA-256)
+  codigo\              -> se crea al instalar (código descomprimido)
+  *.bat                -> se crean al instalar
